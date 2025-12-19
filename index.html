@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Amazon-like Sticky Header -->
+    <header class="amazon-header">
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+            <!-- Address -->
+            <div class="nav-address">
+                <span class="small">Deliver to</span>
+                <span class="bold"><i class="fas fa-map-marker-alt"></i> Pakistan</span>
+            </div>
+            <!-- Search Bar -->
+            <div class="nav-search" role="search" aria-label="Site search">
+                <select class="search-category" aria-label="Search category">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                    <option>Home</option>
+                </select>
+                <input id="siteSearch" type="text" class="search-input" placeholder="Search Amazon.in" aria-label="Search">
+                <button class="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+            </div>
+            <!-- Account & Orders -->
+            <div class="nav-links">
+                <div class="nav-dropdown">
+                    <span>Hello, Sign in<br><b>Account & Lists</b> <i class="fas fa-caret-down"></i></span>
+                    <div class="dropdown-content">
+                        <a href="#">Your Account</a>
+                        <a href="#">Orders</a>
+                        <a href="#">Wishlist</a>
+                    </div>
+                </div>
+                <a href="#">Returns<br><b>& Orders</b></a>
+                <a href="#" aria-label="Cart - 2 items"><i class="fas fa-shopping-cart" aria-hidden="true"></i> <span class="visually-hidden">Cart</span> <span class="cart-badge">2</span></a>
+            </div>
+        </div>
+        <!-- Mega Menu -->
+        <nav class="mega-menu" aria-label="Main navigation">
+            <ul>
+                <li><a href="#">All</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Mobiles</a></li>
+                <li><a href="#">Fashion</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Prime</a></li>
+                <li><a href="#">Home & Kitchen</a></li>
+                <li><a href="#">Amazon Pay</a></li>
+                <li><a href="#">Gift Ideas</a></li>
+                <li><a href="#">Computers</a></li>
+                <li><a href="#">Toys & Games</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-section">
+        <div class="hero-text">
+            <h1>Welcome to Amazon</h1>
+            <p>Shop the best products at the best prices!</p>
+        </div>
+    </section>
+
+    <!-- Main Content Layout: Sidebar + Main -->
+    <div class="main-layout">
+        <!-- Sidebar: Advanced Categories & Filters (Futuristic style) -->
+        <aside class="sidebar">
+            <!-- Categories (futuristic tiles) -->
+            <div class="sidebar-section futuristic">
+                <h3>Categories</h3>
+                <div class="category-list">
+                    <a class="category-item" href="#"><i class="fas fa-tv"></i><span>Electronics</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-tshirt"></i><span>Fashion</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-couch"></i><span>Home & Kitchen</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-book"></i><span>Books</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-gamepad"></i><span>Toys & Games</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-football-ball"></i><span>Sports</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-heart"></i><span>Beauty</span></a>
+                    <a class="category-item" href="#"><i class="fas fa-mobile-alt"></i><span>Mobiles</span></a>
+                </div>
+            </div>
+
+            <!-- Price Filter with range slider (static visual) -->
+            <div class="sidebar-section futuristic">
+                <h3>Filter by Price</h3>
+                <div class="price-filter">
+                    <input type="range" min="0" max="1000" value="200" class="price-range" id="priceRange">
+                    <div class="range-values">Price: <span class="range-value">$200</span></div>
+                    <button class="apply-filter">Apply Filter</button>
+                </div>
+                <div class="popular-tags">
+                    <span class="tag">Under $25</span>
+                    <span class="tag">$25 - $50</span>
+                    <span class="tag">$50 - $100</span>
+                    <span class="tag">$100+</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Product Content -->
+        <main id="main" class="main-content">
+            <!-- Featured Products Section -->
+            <section class="products-section">
+                <h2>Featured Products</h2>
+                <div class="products-amazon-grid">
+                    <!-- Row 1 -->
+                    <div class="product-box">
+                        <h3>Electronics</h3>
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="Electronics">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Fashion</h3>
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Fashion">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Home & Kitchen</h3>
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Home & Kitchen">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Mobiles</h3>
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=80" alt="Mobiles">
+                        <a href="#">See more</a>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="product-box">
+                        <h3>Beauty & Health</h3>
+                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Beauty & Health">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Books</h3>
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Books">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Sports & Fitness</h3>
+                        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=400&q=80" alt="Sports & Fitness">
+                        <a href="#">See more</a>
+                    </div>
+                    <div class="product-box">
+                        <h3>Toys & Games</h3>
+                        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Toys & Games">
+                        <a href="#">See more</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deals of the Day Section -->
+            <section class="deals-section">
+                <h2>Deals of the Day</h2>
+                <div class="deals-grid">
+                    
+                    <div class="deal-card">
+                        <img src="https://m.media-amazon.com/images/I/81OaXwn1x4L._AC_UL320_.jpg" alt="Smart Watch">
+                        <div class="deal-info">
+                            <h4>Smart Watch</h4>
+                            <p class="deal-price">Now $39.99 <span class="old-price">$49.99</span></p>
+                        </div>
+                    </div>
+                    <div class="deal-card">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="Headphones">
+                        <div class="deal-info">
+                            <h4>Wireless Headphones</h4>
+                            <p class="deal-price">Now $24.99 <span class="old-price">$29.99</span></p>
+                        </div>
+                    </div>
+                    <div class="deal-card">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Fashion">
+                        <div class="deal-info">
+                            <h4>Men's Jacket</h4>
+                            <p class="deal-price">Now $49.99 <span class="old-price">$69.99</span></p>
+                        </div>
+                    </div>
+                    <div class="deal-card">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Book">
+                        <div class="deal-info">
+                            <h4>Bestseller Book</h4>
+                            <p class="deal-price">Now $9.99 <span class="old-price">$14.99</span></p>
+                        </div>
+                    </div>
+                    <div class="deal-card">
+                        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=400&q=80" alt="Sports">
+                        <div class="deal-info">
+                            <h4>Yoga Mat</h4>
+                            <p class="deal-price">Now $12.99 <span class="old-price">$19.99</span></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonials-grid futuristic-testimonials">
+                    <div class="testimonial-card">
+                        <div class="avatar">PS</div>
+                        <div class="testimonial-body">
+                            <p class="quote">"Amazing service and ultra-fast delivery — exceeded my expectations!"</p>
+                            <div class="meta"><span class="name">Priya S.</span> <span class="rating">★★★★☆</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="avatar">JD</div>
+                        <div class="testimonial-body">
+                            <p class="quote">"Sleek UI and great deals. The product quality is top-notch."</p>
+                            <div class="meta"><span class="name">John D.</span> <span class="rating">★★★★★</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="avatar">AK</div>
+                        <div class="testimonial-body">
+                            <p class="quote">"Customer support was helpful and responsive. Smooth experience."</p>
+                            <div class="meta"><span class="name">Aisha K.</span> <span class="rating">★★★★☆</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Newsletter Signup Section (Futuristic) -->
+            <section class="newsletter-section">
+                <div class="newsletter-card">
+                    <div class="newsletter-left">
+                        <h2>Join our Newsletter</h2>
+                        <p class="sub">Get exclusive deals, early access and 10% off your first order.</p>
+                    </div>
+                    <div class="newsletter-right">
+                        <form class="newsletter-form" onsubmit="return false;">
+                            <div class="input-wrap">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" placeholder="Enter your email" required>
+                            </div>
+                            <button type="submit" class="cta">Subscribe</button>
+                        </form>
+                        <div class="newsletter-privacy">We respect your privacy. Unsubscribe anytime.</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Multi-row Footer Section -->
+    <footer>
+        <div class="footer-links">
+            <div class="footer-col">
+                <h4>Get to Know Us</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Releases</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect with Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Make Money with Us</h4>
+                <ul>
+                    <li><a href="#">Sell on Amazon</a></li>
+                    <li><a href="#">Affiliate Program</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Let Us Help You</h4>
+                <ul>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Shipping Rates</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Amazon Clone</p>
+            <div class="footer-author">By <b>Qasim</b></div>
+        </div>
+    </footer>
+</body>
+</html>
