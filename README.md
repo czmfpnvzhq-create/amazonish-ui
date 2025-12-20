@@ -23,3 +23,6 @@ How to view
 Author
 
 Website built by Qasim
+
+<img width="940" height="443" alt="image" src="https://github.com/user-attachments/assets/59910f00-6562-40a3-a625-453101fa424d" />
+
